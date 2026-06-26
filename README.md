@@ -70,3 +70,4 @@ src/
 ├── App.vue
 └── main.js
 ```
+Desenvolvido por João Guilherme Sousa Figueiredo 
